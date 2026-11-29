@@ -5,7 +5,7 @@ description = "Base-game Catan rules engine and hot-seat CLI"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.163.0",
+    "fastapi>=0.165.0",
     "gamekit",
     "uvicorn[standard]>=0.54.0",
 ]
@@ -19,7 +19,7 @@ dependencies = [
 rl = [
     "gamekit[rl]",
     "gymnasium>=1.4.0",
-    "numpy>=2.5.4",
+    "numpy>=2.5.5",
 ]
 rl-train = [
     "catan[rl]",
@@ -51,11 +51,11 @@ catan = "main:main"
 [dependency-groups]
 dev = [
     "pre-commit>=4.7.0",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
     "mypy>=2.4.1",
     "pytest>=9.2.0",
     "pytest-benchmark>=5.3.1",
-    "hypothesis>=6.170.15",
+    "hypothesis>=6.170.17",
     "httpx>=0.28.1",
 ]
 
