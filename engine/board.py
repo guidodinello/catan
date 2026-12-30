@@ -7,8 +7,6 @@ lives in the module-level ``GEOMETRY`` singleton. Per-game randomized content
 mutable ``Board`` produced by ``generate_board``.
 """
 
-from __future__ import annotations
-
 import random
 from dataclasses import dataclass, field
 from enum import Enum, auto

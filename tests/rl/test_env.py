@@ -8,8 +8,6 @@ would otherwise surface only as a training run that quietly learns nothing.
 That is the same gap truco-py's ``tests/test_env.py`` was written to cover.
 """
 
-from __future__ import annotations
-
 import random
 from pathlib import Path
 

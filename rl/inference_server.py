@@ -56,8 +56,6 @@ the ``InferenceServer`` (and therefore all pipes) before calling
 ``SubprocVecEnv``, and workers must never import or touch CUDA themselves.
 """
 
-from __future__ import annotations
-
 import logging
 import threading
 from collections import defaultdict

@@ -3,8 +3,6 @@ journaled chunked resume, graceful/immediate stop, and the paired statistics.
 Most tests stub the per-game worker; the last ones play real games with a tiny
 checkpoint."""
 
-from __future__ import annotations
-
 import argparse
 import json
 import os

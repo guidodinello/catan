@@ -59,8 +59,6 @@ own disk. The fingerprint/format-version/TTL checks below guard against
 accepted scope limit for this local dev/demo tool, not an oversight.
 """
 
-from __future__ import annotations
-
 import dataclasses
 import json
 import logging

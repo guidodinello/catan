@@ -5,8 +5,6 @@ truth the empirical income tables in ``exp_tables.py`` are validated
 against.
 """
 
-from __future__ import annotations
-
 from dataclasses import dataclass
 from itertools import product
 

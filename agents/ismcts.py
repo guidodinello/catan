@@ -24,8 +24,6 @@ Design (experiment 011, gamekit note 021):
   urgency equal to the parent's mean normalized Q.
 """
 
-from __future__ import annotations
-
 import math
 import random
 from collections import Counter

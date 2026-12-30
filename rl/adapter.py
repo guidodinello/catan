@@ -8,8 +8,6 @@ always the turn seat (the robber-discard queue and trade responses both
 interrupt). Binding it here is the whole adapter -- no engine change.
 """
 
-from __future__ import annotations
-
 from engine.actions import Action
 from engine.game import CatanGame
 from engine.state import GameState, acting_player

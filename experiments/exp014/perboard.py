@@ -8,8 +8,6 @@ Run from the catan-014-run worktree:
     PYTHONPATH=$PWD python perboard.py <label> <workers>
 """
 
-from __future__ import annotations
-
 import json
 import sys
 from functools import partial

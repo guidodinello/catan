@@ -12,8 +12,6 @@ anything computed over many states per game is resampled by *game*
 so plain row resampling is valid.
 """
 
-from __future__ import annotations
-
 from collections.abc import Callable, Mapping
 from typing import Any
 

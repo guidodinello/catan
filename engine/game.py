@@ -25,8 +25,6 @@ principle catanatron applies by confining its flat space to a separate gym
 subpackage.
 """
 
-from __future__ import annotations
-
 import random
 from collections import Counter
 

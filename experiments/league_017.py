@@ -22,8 +22,6 @@ Torch-free at import: RL agents are built lazily inside workers.
         --results-dir <persistent dir> --name league
 """
 
-from __future__ import annotations
-
 import argparse
 import itertools
 import logging

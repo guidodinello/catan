@@ -11,8 +11,6 @@ Every test monkeypatches ``SESSION_DIR`` to ``tmp_path`` so this suite never
 touches the real ``.catan-sessions/``.
 """
 
-from __future__ import annotations
-
 import dataclasses
 import pickle
 import random

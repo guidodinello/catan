@@ -32,8 +32,6 @@ Not run in CI. Example:
         --games 10000 --players 4 --workers 8
 """
 
-from __future__ import annotations
-
 import argparse
 import random
 from collections import Counter, defaultdict

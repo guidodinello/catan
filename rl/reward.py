@@ -10,8 +10,6 @@ gamekit ships no ``RewardShaper`` base class on purpose, so ``compute`` and
 structural conformance needs the method to exist.
 """
 
-from __future__ import annotations
-
 from engine.game import victory_points
 from engine.state import WINNING_VICTORY_POINTS, GameState
 

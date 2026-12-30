@@ -13,8 +13,6 @@ by ``HeuristicAgent``) leaks in here, or if ``legal_actions`` is sorted before
 sampling.
 """
 
-from __future__ import annotations
-
 import random
 from collections import defaultdict
 

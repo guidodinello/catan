@@ -12,8 +12,6 @@ Stdlib-only on purpose (``rl.action_space`` imports no numpy), so this module
 collects and runs in the default CI job as well as the RL one.
 """
 
-from __future__ import annotations
-
 import random
 from enum import Enum
 

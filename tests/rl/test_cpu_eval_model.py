@@ -21,8 +21,6 @@ Imports torch directly, so this module is skipped in the torch-free
 ``Tests (RL)`` CI job, same as ``tests/rl/test_bc.py``'s training-side tests.
 """
 
-from __future__ import annotations
-
 import random
 from typing import Any
 

@@ -5,8 +5,6 @@ hidden information, leaves the live state untouched, is reproducible from its
 seed, and actually lets values override a lopsided prior.
 """
 
-from __future__ import annotations
-
 import random
 from collections.abc import Sequence
 

@@ -11,8 +11,6 @@ this whole module is skipped in the torch-free ``Tests (RL)`` CI job, same
 as ``tests/rl/test_bc.py``'s training-side tests.
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 from typing import Any
 

@@ -23,8 +23,6 @@ That keeps ``ShapedReward``'s potential term telescoping over genuine state
 changes rather than accumulating ``(gamma - 1) * phi`` per keystroke.
 """
 
-from __future__ import annotations
-
 import random
 from collections.abc import Callable, Sequence
 from typing import Any, Literal

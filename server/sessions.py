@@ -9,8 +9,6 @@ classes exist, and it avoids a ``sessions.py``<->``bots.py`` import cycle,
 since ``bots.py`` needs ``GameSession`` as a type for ``step_bots``.
 """
 
-from __future__ import annotations
-
 import secrets
 import time
 from dataclasses import dataclass, field

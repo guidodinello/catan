@@ -62,8 +62,6 @@ class-level attributes with slot descriptors, so ``TrainConfig.gamma`` is
 *not* the default value; ``DEFAULTS.gamma`` is).
 """
 
-from __future__ import annotations
-
 import argparse
 import logging
 import math

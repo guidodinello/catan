@@ -4,8 +4,6 @@ Reads the four n=4000 benchmark JSONs and perboard_*.json, writes analysis/gate_
 Run from the catan-014-run worktree with the frozen venv (PYTHONPATH=$PWD).
 """
 
-from __future__ import annotations
-
 import json
 import re
 from pathlib import Path

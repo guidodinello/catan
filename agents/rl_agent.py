@@ -15,8 +15,6 @@ sb3-contrib and torch are imported lazily inside ``_load_model`` so this
 module is importable -- and testable -- with only the ``rl`` extra installed.
 """
 
-from __future__ import annotations
-
 import random
 from functools import cache
 from pathlib import Path

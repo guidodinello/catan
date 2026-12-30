@@ -12,8 +12,6 @@ in ``tests/golden_phase2_records.json``. This proves the Phase 3 rewrite of
 every committed Phase 2 result is still replayable.
 """
 
-from __future__ import annotations
-
 import json
 import random
 from pathlib import Path

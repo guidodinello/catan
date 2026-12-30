@@ -17,8 +17,6 @@ negotiating a trade is out of scope for a fixed heuristic (see the Phase 3
 plan's scope boundary).
 """
 
-from __future__ import annotations
-
 from engine.actions import (
     Action,
     BuyDevCard,

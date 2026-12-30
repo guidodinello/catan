@@ -11,8 +11,6 @@ games statistically comparable across arms; a single live web game has no
 arm to be fair against, so ``seat_kinds`` is just per-seat ground truth.
 """
 
-from __future__ import annotations
-
 import hashlib
 import importlib.util
 import os

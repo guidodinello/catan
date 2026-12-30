@@ -3,8 +3,6 @@ forward reproduces the policy's own probabilities, a zero budget is exactly
 ``RLAgent``, and a searched game runs end to end. Needs the training stack;
 skipped without it."""
 
-from __future__ import annotations
-
 import dataclasses
 import random
 from typing import Any, cast

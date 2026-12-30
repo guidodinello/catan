@@ -13,8 +13,6 @@ itself chooses to apply and from public ``GameState``/``victory_points``
 reads -- no private engine internals are touched.
 """
 
-from __future__ import annotations
-
 import random
 from collections.abc import Callable, Sequence
 from concurrent.futures import ProcessPoolExecutor, as_completed

@@ -12,8 +12,6 @@ pass unchanged on both sides of that refactor. Each entry is
 ``next_rng_draw`` pins how many draws the reset consumed.
 """
 
-from __future__ import annotations
-
 import hashlib
 import random
 from pathlib import Path

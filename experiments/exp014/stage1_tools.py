@@ -12,8 +12,6 @@ check-splits  : sanity checks on the BC dataset's game ids and the split sizes.
 ``game_id.npy``); the other two subcommands are the as-run code.
 """
 
-from __future__ import annotations
-
 import argparse
 import hashlib
 import json
