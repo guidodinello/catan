@@ -13,9 +13,9 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-from rl import train as train_mod  # noqa: E402
-from rl.evaluate import RegressionGuard, summarize  # noqa: E402
-from rl.train import TrainConfig, evaluate_in_loop, in_loop_eval_seeds  # noqa: E402
+from rl import train as train_mod
+from rl.evaluate import RegressionGuard, summarize
+from rl.train import TrainConfig, evaluate_in_loop, in_loop_eval_seeds
 
 EVAL_EVERY = 250_000
 

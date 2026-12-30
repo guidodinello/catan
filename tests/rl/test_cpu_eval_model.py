@@ -28,7 +28,7 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
 torch = pytest.importorskip("torch")
 

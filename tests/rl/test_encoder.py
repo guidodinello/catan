@@ -18,19 +18,19 @@ import pytest
 
 pytest.importorskip("numpy")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
-from agents.random_agent import RandomAgent  # noqa: E402
-from engine.board import Resource  # noqa: E402
-from engine.game import CatanGame  # noqa: E402
-from engine.state import (  # noqa: E402
+from agents.random_agent import RandomAgent
+from engine.board import Resource
+from engine.game import CatanGame
+from engine.state import (
     DevCard,
     DevCardType,
     GameState,
     Phase,
     acting_player,
 )
-from rl.encoder import OBS_DIM, ObservationEncoder  # noqa: E402
+from rl.encoder import OBS_DIM, ObservationEncoder
 
 
 def _mid_game_state(seed: int = 4) -> GameState:

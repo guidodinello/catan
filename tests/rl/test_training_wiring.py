@@ -20,14 +20,14 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
-from agents.heuristic import HeuristicAgent  # noqa: E402
-from agents.random_agent import (  # noqa: E402
+from agents.heuristic import HeuristicAgent
+from agents.random_agent import (
     RandomAgent,
     StratifiedRandomAgent,
 )
-from experiments.benchmark import (  # noqa: E402
+from experiments.benchmark import (
     CHECKPOINT_MODES,
     MODE_LINEUPS,
     RL_MODES,
@@ -35,13 +35,13 @@ from experiments.benchmark import (  # noqa: E402
     _result_name,
     run_arm,
 )
-from rl.evaluate import (  # noqa: E402
+from rl.evaluate import (
     WinRate,
     evaluate_winrate,
     random_predictor,
     summarize,
 )
-from rl.train import (  # noqa: E402
+from rl.train import (
     OPPONENT_KINDS,
     TrainConfig,
     build_opponent,

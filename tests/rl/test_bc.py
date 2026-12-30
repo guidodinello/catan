@@ -17,18 +17,18 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
-from rl.action_space import N_ATOMS  # noqa: E402
-from rl.bc import (  # noqa: E402
+from rl.action_space import N_ATOMS
+from rl.bc import (
     VALIDATION_MOD,
     Dataset,
     game_split,
     generate,
     load_dataset,
 )
-from rl.encoder import OBS_DIM  # noqa: E402
-from rl.evaluate import RegressionGuard  # noqa: E402
+from rl.encoder import OBS_DIM
+from rl.evaluate import RegressionGuard
 
 # ---------------------------------------------------------------------------
 # Dataset generation (torch-free)

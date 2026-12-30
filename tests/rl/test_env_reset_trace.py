@@ -21,12 +21,12 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-from gamekit.rl.selfplay import OpponentPool  # noqa: E402
+from gamekit.rl.selfplay import OpponentPool
 
-from agents.heuristic import HeuristicAgent  # noqa: E402
-from engine.actions import Action  # noqa: E402
-from engine.state import GameState  # noqa: E402
-from rl.env import CatanEnv, make_env  # noqa: E402
+from agents.heuristic import HeuristicAgent
+from engine.actions import Action
+from engine.state import GameState
+from rl.env import CatanEnv, make_env
 
 RESET_SEEDS = (0, 1, 2, 3, 4, 5)
 
