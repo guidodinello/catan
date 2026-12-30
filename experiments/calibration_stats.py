@@ -129,7 +129,8 @@ def irls_logistic(
 
 
 def logistic_predict(x: FloatArray, w: FloatArray) -> FloatArray:
-    return 1.0 / (1.0 + np.exp(-np.clip(x @ w, -30, 30)))
+    p: FloatArray = 1.0 / (1.0 + np.exp(-np.clip(x @ w, -30, 30)))
+    return p
 
 
 def standardize(train: FloatArray, *others: FloatArray) -> list[FloatArray]:

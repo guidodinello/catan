@@ -34,7 +34,8 @@ RL_SEAT = 0
 
 
 def _stub_value(obs: np.ndarray) -> np.ndarray:
-    return np.asarray(obs)[:, :8].sum(axis=1) * 0.01
+    values: np.ndarray = np.asarray(obs)[:, :8].sum(axis=1) * 0.01
+    return values
 
 
 def _factory(num_players: int, engine_seed: int, driver_seed: int) -> list[CatanAgent]:

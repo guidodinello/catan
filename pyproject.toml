@@ -146,6 +146,14 @@ warn_unused_ignores = true
 module = ["sb3_contrib.*", "stable_baselines3.*", "torch.*", "tensorboard.*"]
 ignore_missing_imports = true
 
+# With numpy 2.6's stubs, mypy 2.5.0 spends minutes checking
+# `gymnasium.wrappers`, which `import gymnasium` pulls in and this repo never
+# imports itself. Skipping it makes wrapper classes `Any`. Drop this once a
+# cold check with a newer mypy or numpy is fast without it.
+[[tool.mypy.overrides]]
+module = ["gymnasium.wrappers.*"]
+follow_imports = "skip"
+
 # scripts/capture_screenshots.py runs under `uv run --with playwright --with
 # pillow` (see its docstring); neither is a project dependency, so the
 # type-check env doesn't have them.
