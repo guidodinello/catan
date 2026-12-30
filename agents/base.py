@@ -8,8 +8,6 @@ codebase's annotations use; ``isinstance`` checks stay against the bare
 ``tests/test_agents.py`` already does.
 """
 
-from __future__ import annotations
-
 from gamekit import Agent as Agent
 
 from engine.actions import Action

@@ -7,8 +7,6 @@ Uses tiny real ``MaskablePPO`` models (1 env, small ``n_steps``), so this
 needs the training stack and is skipped without it.
 """
 
-from __future__ import annotations
-
 import dataclasses
 import json
 import zipfile

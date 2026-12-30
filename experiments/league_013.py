@@ -29,8 +29,6 @@ Torch-free at import: RL agents are built lazily inside workers.
         --ckpt-root <dir with the checkpoints> --results-dir <dir> --name league
 """
 
-from __future__ import annotations
-
 import argparse
 import hashlib
 import itertools

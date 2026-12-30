@@ -30,8 +30,6 @@ Run from the worktree with the main checkout's interpreter:
         -m experiments.search_eval run --arm heur --sims 64 --games 4000 ...
 """
 
-from __future__ import annotations
-
 import argparse
 import dataclasses
 import hashlib

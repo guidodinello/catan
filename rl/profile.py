@@ -32,8 +32,6 @@ forward (see ``rl.bc._forward``) alongside plain ``model.predict`` so the
 SB3-overhead-vs-raw-forward split is visible on its own.
 """
 
-from __future__ import annotations
-
 import argparse
 import logging
 import sys

@@ -5,8 +5,6 @@ rl seat is a ``TradingHeuristicAgent`` standing in under the ``rl_reject`` role
 name (it accepts offers, so trade probes and forks actually fire).
 """
 
-from __future__ import annotations
-
 import pytest
 
 # numpy comes with the `rl` extra; the plain "Tests (Python)" job has none.

@@ -29,8 +29,6 @@ atom is the offset from the acting seat, so one policy transfers across seats
 (the observation encoder is seat-relative for the same reason).
 """
 
-from __future__ import annotations
-
 from engine.actions import (
     AcceptTrade,
     Action,

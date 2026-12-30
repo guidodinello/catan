@@ -18,8 +18,6 @@ Deliberately not compared against ``player_view``: that function *redacts*
 driver divergence would corrupt most quietly. This compares raw state.
 """
 
-from __future__ import annotations
-
 import dataclasses
 from pathlib import Path
 from typing import Any, cast

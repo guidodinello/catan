@@ -6,8 +6,6 @@ Torch-free, so it runs in the ``Tests (RL)`` CI job: ``evaluate_winrate`` is
 monkeypatched, and on ``device="cpu"`` ``_cpu_eval_model`` is a no-op.
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 from typing import Any
 

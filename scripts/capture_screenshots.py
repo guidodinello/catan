@@ -25,8 +25,6 @@ re-encoded with ffmpeg's two-pass palettegen/paletteuse; the content is
 reproducible, the bytes are not.
 """
 
-from __future__ import annotations
-
 import argparse
 import io
 import json

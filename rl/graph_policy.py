@@ -19,8 +19,6 @@ Design points (see ``docs/plans/graph-encoder.md``):
 * Pure torch; no GNN library.
 """
 
-from __future__ import annotations
-
 from functools import partial
 from typing import Any
 

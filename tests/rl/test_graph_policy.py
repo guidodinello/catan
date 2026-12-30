@@ -7,8 +7,6 @@ path is untouched by default.
 Needs the training stack (torch, sb3-contrib, gymnasium); skipped without it.
 """
 
-from __future__ import annotations
-
 import random
 from pathlib import Path
 from typing import Any

@@ -7,8 +7,6 @@ The pure-function and CLI tests need only the ``rl`` extra (they run in CI's
 test-rl job); the model tests need the training stack and skip without it.
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 
 import pytest

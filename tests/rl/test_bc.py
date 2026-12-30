@@ -10,8 +10,6 @@ torch directly and are skipped there, exactly like ``tests/rl/test_env.py``'s
 ``rl/train.py``/``RegressionGuard`` for the precedent.
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 from typing import Any
 

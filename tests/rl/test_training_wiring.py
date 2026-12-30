@@ -13,8 +13,6 @@ surfaced only mid-rollout as ``unsupported operand type(s) for *:
 Nothing here imports torch, so it runs in the ``Tests (RL)`` CI job.
 """
 
-from __future__ import annotations
-
 import random
 from pathlib import Path
 

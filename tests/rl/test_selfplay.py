@@ -9,8 +9,6 @@ that never touches sb3-contrib. That's what lets this whole module run in the
 torch-free ``Tests (RL)`` CI job.
 """
 
-from __future__ import annotations
-
 import random
 from pathlib import Path
 

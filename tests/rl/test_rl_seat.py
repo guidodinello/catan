@@ -4,8 +4,6 @@ thread, domestic-trade responses are forced to reject, and a game with rl
 seats runs through the HTTP API. Needs the training stack; skipped without it.
 """
 
-from __future__ import annotations
-
 import random
 from pathlib import Path
 

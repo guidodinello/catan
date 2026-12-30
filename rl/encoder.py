@@ -19,8 +19,6 @@ Board statics are precomputed once per episode by ``reset()``; only the
 robber-dependent parts are recomputed per step.
 """
 
-from __future__ import annotations
-
 import numpy as np
 from numpy.typing import NDArray
 

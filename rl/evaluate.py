@@ -20,8 +20,6 @@ interval is +/-7 to +/-10 points and a "plateau" is indistinguishable from
 noise.
 """
 
-from __future__ import annotations
-
 import random
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field

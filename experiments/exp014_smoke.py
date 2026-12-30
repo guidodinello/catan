@@ -19,8 +19,6 @@ Results go to ``<out>/smoke.json``; run it in a named tmux session with a log
 file under the same directory (see the log's Run protocol).
 """
 
-from __future__ import annotations
-
 import argparse
 import json
 import logging

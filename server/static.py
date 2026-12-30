@@ -3,8 +3,6 @@ as static files, so one ``uv run uvicorn server.app:app`` serves both the
 API and the UI -- no separate frontend dev server needed to actually play.
 """
 
-from __future__ import annotations
-
 import logging
 from pathlib import Path
 

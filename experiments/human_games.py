@@ -23,8 +23,6 @@ records were made with different checkpoints, since one result must name one
 checkpoint.
 """
 
-from __future__ import annotations
-
 import argparse
 import json
 import sys

@@ -19,8 +19,6 @@ Not run in CI. Example:
         --arm vs_trading_heuristic --games 200 --workers 6 --checkpoint <zip>
 """
 
-from __future__ import annotations
-
 import argparse
 import copy
 import hashlib

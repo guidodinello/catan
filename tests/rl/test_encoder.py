@@ -12,8 +12,6 @@ can actually fail.
 ``victory_points`` and ``true_victory_points`` *is* hidden information.
 """
 
-from __future__ import annotations
-
 import random
 
 import pytest

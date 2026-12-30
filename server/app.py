@@ -7,8 +7,6 @@ session lifecycle in ``server/sessions.py``, all bot turn-stepping in
 those -- it never decides whether a move is legal itself.
 """
 
-from __future__ import annotations
-
 import os
 import secrets
 from collections.abc import AsyncIterator

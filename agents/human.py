@@ -4,8 +4,6 @@
 a full bundle, so there is no sentinel to resolve.
 """
 
-from __future__ import annotations
-
 from collections import defaultdict
 
 from engine.actions import Action, CounterTrade, ProposeTrade

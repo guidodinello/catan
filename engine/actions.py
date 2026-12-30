@@ -5,8 +5,6 @@ One class per action type; ``Action`` is the union alias used by
 ``dict[Resource, int]`` with only positive counts present.
 """
 
-from __future__ import annotations
-
 from dataclasses import dataclass, field
 
 from .board import Cube, Resource

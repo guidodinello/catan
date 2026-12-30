@@ -24,8 +24,6 @@ Fully deterministic: it draws from no RNG (ties break by ``Resource`` enum
 order), so results depend only on the game state.
 """
 
-from __future__ import annotations
-
 from engine.actions import (
     AcceptTrade,
     Action,

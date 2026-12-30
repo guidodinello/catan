@@ -8,8 +8,6 @@ The critic was trained on ``ShapedReward`` (``phi = public VP / 10``,
 ``V+`` removes it. Neither is a probability.
 """
 
-from __future__ import annotations
-
 from typing import Any
 
 import numpy as np

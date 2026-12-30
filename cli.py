@@ -6,8 +6,6 @@ hand, then defer the actual choice to whichever ``agents.Agent`` occupies
 that seat, apply it, and repeat until the game ends.
 """
 
-from __future__ import annotations
-
 from collections import defaultdict
 
 from agents import Agent, HeuristicAgent, HumanAgent

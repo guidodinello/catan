@@ -7,8 +7,6 @@ game, so it gets its own serializer (``serialize_geometry``) meant to be
 called once per game, not once per turn.
 """
 
-from __future__ import annotations
-
 import dataclasses
 from enum import Enum
 from typing import Any

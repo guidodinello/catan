@@ -17,8 +17,6 @@ Run directly, e.g.:
     uv run python -m experiments.exp_placement a2 --games 20000
 """
 
-from __future__ import annotations
-
 import argparse
 from collections import defaultdict
 from dataclasses import asdict

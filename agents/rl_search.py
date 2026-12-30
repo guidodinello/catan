@@ -8,8 +8,6 @@ the no-search arm of experiment 011. The search itself is torch-free and lives
 in ``agents/ismcts.py``; torch and sb3 are imported lazily here.
 """
 
-from __future__ import annotations
-
 import random
 import time
 from collections import defaultdict

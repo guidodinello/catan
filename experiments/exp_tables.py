@@ -12,8 +12,6 @@ Run directly:
     uv run python -m experiments.exp_tables --games 10000 --players 4
 """
 
-from __future__ import annotations
-
 import argparse
 from collections import Counter
 from datetime import UTC, datetime

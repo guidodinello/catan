@@ -5,8 +5,6 @@ an explicit ``copy()`` that forks every mutable field (including the RNG
 stream), so rollout branches never alias each other's data.
 """
 
-from __future__ import annotations
-
 import random
 from dataclasses import dataclass, field
 from enum import Enum, auto

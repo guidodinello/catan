@@ -60,8 +60,6 @@ candidates, so some labels are arbitrary and the clone is scored wrong even
 when it picks an equally good alternative.
 """
 
-from __future__ import annotations
-
 import argparse
 import logging
 import sys

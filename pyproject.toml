@@ -73,7 +73,10 @@ line-length = 88
 extend-exclude = ["docs"]
 
 [tool.ruff.lint]
-select = ["E", "F", "B", "I", "N", "W", "UP"]
+select = ["E", "F", "B", "I", "N", "W", "UP", "TID251"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"__future__.annotations".msg = "Python 3.14 evaluates annotations lazily (PEP 649); drop this import."
 
 [tool.ruff.lint.isort]
 known-first-party = ["engine", "experiments", "agents", "server", "rl"]
