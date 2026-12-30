@@ -9,10 +9,10 @@ pytest.importorskip("torch")
 pytest.importorskip("gymnasium")
 pytest.importorskip("sb3_contrib")
 
-from experiments import league_013 as lg  # noqa: E402
-from experiments.benchmark import _recover_seat_order  # noqa: E402
-from experiments.rollout import run_game  # noqa: E402
-from rl.train import TrainConfig, build_model, build_vec_env  # noqa: E402
+from experiments import league_013 as lg
+from experiments.benchmark import _recover_seat_order
+from experiments.rollout import run_game
+from rl.train import TrainConfig, build_model, build_vec_env
 
 
 @pytest.fixture(scope="module")

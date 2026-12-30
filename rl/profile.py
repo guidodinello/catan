@@ -115,7 +115,7 @@ def _get_attr(obj: object, name: str) -> Any:
     docstring for why this module goes through these instead of plain
     attribute access on the sb3-contrib/stable-baselines3 objects it
     monkeypatches."""
-    return getattr(obj, name)  # noqa: B009 -- see docstring
+    return getattr(obj, name)
 
 
 def _set_attr(obj: object, name: str, value: Any) -> None:
@@ -129,7 +129,7 @@ def _set_attr(obj: object, name: str, value: Any) -> None:
     ``HeuristicAgent`` (first-party, always fully typed either way) doesn't
     have this problem and keeps its own plain
     ``# type: ignore[method-assign]`` at its one call site below."""
-    setattr(obj, name, value)  # noqa: B010 -- see docstring
+    setattr(obj, name, value)
 
 
 def _patch_predict(target_cls: object, acc: _Accumulator) -> Any:

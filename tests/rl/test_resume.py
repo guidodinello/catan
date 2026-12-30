@@ -18,8 +18,8 @@ import pytest
 pytest.importorskip("gymnasium")
 pytest.importorskip("sb3_contrib")
 
-from rl import train as train_mod  # noqa: E402
-from rl.train import (  # noqa: E402
+from rl import train as train_mod
+from rl.train import (
     TrainConfig,
     _load_resumed_model,
     _make_guard,

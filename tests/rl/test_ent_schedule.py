@@ -13,7 +13,7 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-from rl.train import (  # noqa: E402
+from rl.train import (
     TrainConfig,
     build_parser,
     config_from_args,

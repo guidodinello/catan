@@ -15,20 +15,20 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-import numpy as np  # noqa: E402
-from gamekit.rl.protocols import RewardFn  # noqa: E402
-from gamekit.rl.selfplay import OpponentPool  # noqa: E402
-from gymnasium import spaces  # noqa: E402
+import numpy as np
+from gamekit.rl.protocols import RewardFn
+from gamekit.rl.selfplay import OpponentPool
+from gymnasium import spaces
 
-from agents.heuristic import HeuristicAgent  # noqa: E402
-from agents.random_agent import RandomAgent  # noqa: E402
-from engine.actions import Action  # noqa: E402
-from engine.state import GameState, Phase  # noqa: E402
-from rl.action_space import N_ATOMS, TRADE_COUNTER, TRADE_PROPOSE  # noqa: E402
-from rl.adapter import CatanTurnBasedGame  # noqa: E402
-from rl.encoder import OBS_DIM  # noqa: E402
-from rl.env import CatanEnv, make_env  # noqa: E402
-from rl.reward import ShapedReward, SparseReward  # noqa: E402
+from agents.heuristic import HeuristicAgent
+from agents.random_agent import RandomAgent
+from engine.actions import Action
+from engine.state import GameState, Phase
+from rl.action_space import N_ATOMS, TRADE_COUNTER, TRADE_PROPOSE
+from rl.adapter import CatanTurnBasedGame
+from rl.encoder import OBS_DIM
+from rl.env import CatanEnv, make_env
+from rl.reward import ShapedReward, SparseReward
 
 
 def _sample_legal(env: CatanEnv, rng: random.Random) -> np.int64:

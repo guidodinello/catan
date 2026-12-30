@@ -10,16 +10,16 @@ import pytest
 # numpy comes with the `rl` extra; the plain "Tests (Python)" job has none.
 pytest.importorskip("numpy")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
-from agents import CatanAgent, TradingHeuristicAgent  # noqa: E402
-from engine.actions import ProposeTrade  # noqa: E402
-from engine.board import Resource  # noqa: E402
-from engine.game import CatanGame  # noqa: E402
-from engine.state import Phase  # noqa: E402
-from experiments import calibration_stats as cs  # noqa: E402
-from experiments.calibration_analysis import analyze  # noqa: E402
-from experiments.critic_calibration import (  # noqa: E402
+from agents import CatanAgent, TradingHeuristicAgent
+from engine.actions import ProposeTrade
+from engine.board import Resource
+from engine.game import CatanGame
+from engine.state import Phase
+from experiments import calibration_stats as cs
+from experiments.calibration_analysis import analyze
+from experiments.critic_calibration import (
     OFF_LIMITS,
     SEED_RANGES,
     Job,
@@ -27,14 +27,15 @@ from experiments.critic_calibration import (  # noqa: E402
     play_and_record,
     stack_samples,
 )
-from experiments.rollout import run_game  # noqa: E402
+from experiments.rollout import run_game
 
 NUM_PLAYERS = 4
 RL_SEAT = 0
 
 
 def _stub_value(obs: np.ndarray) -> np.ndarray:
-    return np.asarray(obs)[:, :8].sum(axis=1) * 0.01
+    values: np.ndarray = np.asarray(obs)[:, :8].sum(axis=1) * 0.01
+    return values
 
 
 def _factory(num_players: int, engine_seed: int, driver_seed: int) -> list[CatanAgent]:

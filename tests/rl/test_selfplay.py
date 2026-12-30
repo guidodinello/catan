@@ -16,10 +16,10 @@ import pytest
 
 pytest.importorskip("gymnasium")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
-from rl.evaluate import RegressionGuard  # noqa: E402
-from rl.train import (  # noqa: E402
+from rl.evaluate import RegressionGuard
+from rl.train import (
     TrainConfig,
     TrainResult,
     _checkpoint_dir,
