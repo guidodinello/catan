@@ -22,10 +22,10 @@ import numpy as np
 
 torch = pytest.importorskip("torch")
 
-from agents.rl_agent import lean_predict_batch  # noqa: E402
-from rl.encoder import OBS_DIM  # noqa: E402
-from rl.inference_server import InferenceServer  # noqa: E402
-from rl.train import TrainConfig, build_model, build_vec_env  # noqa: E402
+from agents.rl_agent import lean_predict_batch
+from rl.encoder import OBS_DIM
+from rl.inference_server import InferenceServer
+from rl.train import TrainConfig, build_model, build_vec_env
 
 
 def _tiny_checkpoint(tmp_path: Path, seed: int = 0) -> Path:

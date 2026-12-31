@@ -42,8 +42,8 @@ def make_sweep_ds(src: Path, dst: Path) -> None:
     keep = np.flatnonzero(np.asarray(game_id) % 10 != 0)
     manifest = {
         "source": str(src),
-        "rows_kept": int(len(keep)),
-        "rows_total": int(len(game_id)),
+        "rows_kept": len(keep),
+        "rows_total": len(game_id),
     }
     for name in FILES:
         arr = np.load(src / f"{name}.npy", mmap_mode="r")

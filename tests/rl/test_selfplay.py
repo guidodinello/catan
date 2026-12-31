@@ -318,7 +318,7 @@ def test_build_env_in_selfplay_mode_builds_a_playable_env_from_an_empty_pool(
     )
     env = build_env(cfg, rank=0)
 
-    obs, info = env.reset(seed=1)
+    obs, _info = env.reset(seed=1)
     assert obs.shape == env.observation_space.shape
     rng = random.Random(1)
     for _ in range(500):

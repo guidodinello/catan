@@ -183,10 +183,10 @@ def test_regression_guard_seeded_with_clone_rate_stops_on_drop_below_it() -> Non
 # ---------------------------------------------------------------------------
 
 torch = pytest.importorskip("torch")
-import torch.nn.functional as functional  # noqa: E402
+from torch.nn import functional
 
-from rl.bc import _forward, train_bc  # noqa: E402
-from rl.train import TrainConfig, build_model, build_vec_env  # noqa: E402
+from rl.bc import _forward, train_bc
+from rl.train import TrainConfig, build_model, build_vec_env
 
 
 def _tiny_dataset(tmp_path: Path, games: int = 3, seed_base: int = 11) -> Dataset:

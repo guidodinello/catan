@@ -111,7 +111,8 @@ MAX_TRADE_SIDE = 4  # engine's MAX_TRADE_OFFER_SIDE, for normalization only
 
 
 def _clip01(value: float) -> float:
-    return 0.0 if value < 0.0 else (1.0 if value > 1.0 else value)
+    # A conditional on purpose: min() is slower, and the encoder calls this a lot.
+    return 0.0 if value < 0.0 else (1.0 if value > 1.0 else value)  # noqa: FURB136
 
 
 class ObservationEncoder:

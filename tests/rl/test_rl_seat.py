@@ -13,16 +13,16 @@ pytest.importorskip("gymnasium")
 pytest.importorskip("sb3_contrib")
 torch = pytest.importorskip("torch")
 
-from fastapi.testclient import TestClient  # noqa: E402
+from fastapi.testclient import TestClient
 
-import server.bots as bots_mod  # noqa: E402
-import server.persistence as persistence_mod  # noqa: E402
-from agents import rl_agent as rl_agent_mod  # noqa: E402
-from engine.actions import AcceptTrade, RejectTrade  # noqa: E402
-from engine.game import CatanGame  # noqa: E402
-from engine.state import Phase  # noqa: E402
-from rl.train import TrainConfig, build_model, build_vec_env  # noqa: E402
-from server.app import app  # noqa: E402
+import server.bots as bots_mod
+import server.persistence as persistence_mod
+from agents import rl_agent as rl_agent_mod
+from engine.actions import AcceptTrade, RejectTrade
+from engine.game import CatanGame
+from engine.state import Phase
+from rl.train import TrainConfig, build_model, build_vec_env
+from server.app import app
 
 
 @pytest.fixture(scope="module")

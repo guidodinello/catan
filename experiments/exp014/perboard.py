@@ -44,9 +44,8 @@ def main() -> None:
         )
         for r in records
     ]
-    ref = json.load(
-        open(R / "bench" / f"benchmark_rl_vs_heuristic_p4_{label}_3000000.json")
-    )
+    ref_path = R / "bench" / f"benchmark_rl_vs_heuristic_p4_{label}_3000000.json"
+    ref = json.loads(ref_path.read_text(encoding="utf-8"))
     expect = ref["by_role"]["rl"]["wins"]
     assert sum(rl_won) == expect, f"{label}: replay {sum(rl_won)} != benchmark {expect}"
     out.write_text(

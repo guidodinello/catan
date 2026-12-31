@@ -390,9 +390,10 @@ def run(args: argparse.Namespace) -> None:
         path = out_dir / f"chunk_{base}.json"
         if path.exists():
             prev = json.loads(path.read_text())
-            if prev["config_hash"] != chash or prev["git_commit"] != commit:
-                if not args.allow_commit_change or prev["config_hash"] != chash:
-                    raise SystemExit(f"{path} was written by a different config/commit")
+            if (prev["config_hash"] != chash or prev["git_commit"] != commit) and (
+                not args.allow_commit_change or prev["config_hash"] != chash
+            ):
+                raise SystemExit(f"{path} was written by a different config/commit")
             print(f"chunk {base}: present, skipped", flush=True)
             continue
         journal = out_dir / f"chunk_{base}.partial.jsonl"

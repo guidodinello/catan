@@ -233,9 +233,12 @@ def serialize_action(action: Action, index: int) -> dict[str, Any]:
     fields = _action_fields(action)
     kind = type(action).__name__
     result: dict[str, Any] = {"index": index, "kind": kind, **fields}
-    if kind in {"ProposeTrade", "CounterTrade"}:
-        if not fields["give"] and not fields["receive"]:
-            result["open_ended"] = True
+    if (
+        kind in {"ProposeTrade", "CounterTrade"}
+        and not fields["give"]
+        and not fields["receive"]
+    ):
+        result["open_ended"] = True
     return result
 
 

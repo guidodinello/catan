@@ -5,6 +5,8 @@ rl seat is a ``TradingHeuristicAgent`` standing in under the ``rl_reject`` role
 name (it accepts offers, so trade probes and forks actually fire).
 """
 
+from itertools import pairwise
+
 import pytest
 
 # numpy comes with the `rl` extra; the plain "Tests (Python)" job has none.
@@ -141,5 +143,5 @@ def test_seed_ranges_are_disjoint_from_used_boards_and_rotation_exact() -> None:
         for off_lo, off_hi in OFF_LIMITS:
             assert hi < off_lo or lo > off_hi
     spans.sort()
-    for (_, hi), (lo, _) in zip(spans, spans[1:], strict=False):
+    for (_, hi), (lo, _) in pairwise(spans):
         assert hi < lo

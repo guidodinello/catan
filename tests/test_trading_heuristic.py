@@ -159,7 +159,7 @@ def test_proposal_budget_holds_on_a_static_state() -> None:
 
 
 def test_next_build_cost_works_for_a_responder() -> None:
-    game, state, responder = _offering_state({G: 1}, {W: 1})
+    _game, state, responder = _offering_state({G: 1}, {W: 1})
     assert next_build_cost(state, responder) == CITY_COST
 
 
