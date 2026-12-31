@@ -57,7 +57,8 @@ STEP_BUDGET_DEFAULT = 20_000
 class CatanEnv(gym.Env[NDArray[np.float32], np.int64]):
     """One ``step()`` is one learner decision: an atom, not always an action."""
 
-    metadata: dict[str, list[str]] = {"render_modes": []}
+    # gymnasium declares this per instance, so mypy rejects a ClassVar here.
+    metadata: dict[str, list[str]] = {"render_modes": []}  # noqa: RUF012
 
     def __init__(
         self,

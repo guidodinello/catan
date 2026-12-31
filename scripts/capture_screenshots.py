@@ -42,10 +42,10 @@ import uvicorn
 from PIL import Image
 from playwright.sync_api import Browser, Locator, Page, sync_playwright
 
-import server.persistence as persistence
 from agents import HeuristicAgent
 from engine.actions import PlaceCity, PlaceRoad, PlaceSettlement, RollDice
 from engine.state import GameState, Phase, acting_player
+from server import persistence
 from server.app import app
 from server.bots import SeatKind, apply_to_session, build_agents, step_bots
 from server.serialize import serialize_geometry

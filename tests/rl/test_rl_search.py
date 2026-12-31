@@ -14,19 +14,19 @@ pytest.importorskip("gymnasium")
 pytest.importorskip("sb3_contrib")
 torch = pytest.importorskip("torch")
 
-import numpy as np  # noqa: E402
+import numpy as np
 
-from agents.heuristic import HeuristicAgent  # noqa: E402
-from agents.ismcts import SearchConfig, determinize, keyed_actions  # noqa: E402
-from agents.rl_agent import RLAgent, _load_model  # noqa: E402
-from agents.rl_search import PolicyEvaluator, RLSearchAgent  # noqa: E402
-from engine.game import CatanGame, victory_points  # noqa: E402
-from engine.state import Phase, acting_player  # noqa: E402
-from experiments.benchmark import benchmark_agent_factory  # noqa: E402
-from experiments.rollout import run_game  # noqa: E402
-from rl.action_space import ActionComposer  # noqa: E402
-from rl.encoder import ObservationEncoder  # noqa: E402
-from rl.train import TrainConfig, build_model, build_vec_env  # noqa: E402
+from agents.heuristic import HeuristicAgent
+from agents.ismcts import SearchConfig, determinize, keyed_actions
+from agents.rl_agent import RLAgent, _load_model
+from agents.rl_search import PolicyEvaluator, RLSearchAgent
+from engine.game import CatanGame, victory_points
+from engine.state import Phase, acting_player
+from experiments.benchmark import benchmark_agent_factory
+from experiments.rollout import run_game
+from rl.action_space import ActionComposer
+from rl.encoder import ObservationEncoder
+from rl.train import TrainConfig, build_model, build_vec_env
 
 
 @pytest.fixture(scope="module")

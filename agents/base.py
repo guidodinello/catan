@@ -8,7 +8,7 @@ codebase's annotations use; ``isinstance`` checks stay against the bare
 ``tests/test_agents.py`` already does.
 """
 
-from gamekit import Agent as Agent
+from gamekit import Agent
 
 from engine.actions import Action
 from engine.state import GameState

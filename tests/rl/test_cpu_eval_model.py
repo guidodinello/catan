@@ -32,7 +32,7 @@ import numpy as np
 
 torch = pytest.importorskip("torch")
 
-from rl.train import (  # noqa: E402
+from rl.train import (
     TrainConfig,
     _cpu_eval_model,
     build_model,

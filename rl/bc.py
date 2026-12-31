@@ -427,7 +427,7 @@ def _score_split(
     """Score ``idx`` in ``chunk``-sized pieces, reading only that piece off
     the memory-mapped dataset arrays at a time."""
     import torch
-    import torch.nn.functional as functional
+    from torch.nn import functional
 
     score = _SplitScore()
     policy.eval()
@@ -513,7 +513,7 @@ def train_bc(
     stays sealed for experiment 014 (``docs/experiments/014-graph-encoder.md``).
     """
     import torch
-    import torch.nn.functional as functional
+    from torch.nn import functional
 
     from rl.train import TrainConfig, build_model, build_vec_env
 

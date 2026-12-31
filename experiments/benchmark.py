@@ -378,18 +378,24 @@ def run_arm(
         "vp_card_stats": _vp_card_stats_by_role(records),
         "no_winner_games": sum(1 for r in records if r.winner is None),
         "known_biases": [
-            "PlayVictoryPoint is not gated by has_played_dev_card_this_turn -- "
-            "every agent reveals VP cards immediately. This no longer affects "
-            "win timing (engine.game.true_victory_points/_check_win auto-wins "
-            "on a hidden VP card the instant the true total reaches 10, "
-            "independent of when/whether it's revealed); it's noted here only "
-            "as a residual agent-behavior quirk, not a win-timing bias.",
-            "Bank shortage (_produce) skips a resource when the bank cannot "
-            "cover all claimants; heuristic agents produce more, so they hit "
-            "this more often than random agents did in Phase 2.",
-            "HeuristicAgent is hand-tuned against Phase 2's random-play "
-            "results; a rule that helps against random opponents need not "
-            "help against a good one. heuristic_vs_heuristic is the check.",
+            (
+                "PlayVictoryPoint is not gated by has_played_dev_card_this_turn -- "
+                "every agent reveals VP cards immediately. This no longer affects "
+                "win timing (engine.game.true_victory_points/_check_win auto-wins "
+                "on a hidden VP card the instant the true total reaches 10, "
+                "independent of when/whether it's revealed); it's noted here only "
+                "as a residual agent-behavior quirk, not a win-timing bias."
+            ),
+            (
+                "Bank shortage (_produce) skips a resource when the bank cannot "
+                "cover all claimants; heuristic agents produce more, so they hit "
+                "this more often than random agents did in Phase 2."
+            ),
+            (
+                "HeuristicAgent is hand-tuned against Phase 2's random-play "
+                "results; a rule that helps against random opponents need not "
+                "help against a good one. heuristic_vs_heuristic is the check."
+            ),
             *(
                 [RL_KNOWN_BIAS]
                 if mode in RL_MODES or mode == "rl_search_vs_heuristic"

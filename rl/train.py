@@ -72,6 +72,7 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from functools import partial
+from itertools import pairwise
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
@@ -111,7 +112,7 @@ def parse_ent_schedule(text: str) -> EntSchedule:
         points.append((int(step_text), float(value_text)))
     if any(step < 0 or value < 0 for step, value in points):
         raise ValueError("ent schedule steps and values must be non-negative")
-    if any(a[0] >= b[0] for a, b in zip(points, points[1:], strict=False)):
+    if any(a[0] >= b[0] for a, b in pairwise(points)):
         raise ValueError("ent schedule steps must be strictly increasing")
     return tuple(points)
 
@@ -123,7 +124,7 @@ def ent_coef_at(schedule: EntSchedule, step: int) -> float:
     ``--resume`` see one continuous schedule."""
     if step <= schedule[0][0]:
         return schedule[0][1]
-    for (s0, v0), (s1, v1) in zip(schedule, schedule[1:], strict=False):
+    for (s0, v0), (s1, v1) in pairwise(schedule):
         if step <= s1:
             return v0 + (v1 - v0) * (step - s0) / (s1 - s0)
     return schedule[-1][1]

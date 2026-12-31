@@ -68,12 +68,11 @@ packages = ["engine", "experiments", "agents", "server", "rl"]
 include = ["main.py", "cli.py"]
 
 [tool.ruff]
-target-version = "py314"
 line-length = 88
 extend-exclude = ["docs"]
 
 [tool.ruff.lint]
-select = ["E", "F", "B", "I", "N", "W", "UP", "TID251", "RUF100", "BLE001"]
+extend-select = ["A003", "ASYNC", "B", "F", "RUF006", "TID251"]
 
 [tool.ruff.lint.flake8-tidy-imports.banned-api]
 "__future__.annotations".msg = "Python 3.14 evaluates annotations lazily (PEP 649); drop this import."

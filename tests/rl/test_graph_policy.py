@@ -18,37 +18,37 @@ pytest.importorskip("gymnasium")
 pytest.importorskip("sb3_contrib")
 torch = pytest.importorskip("torch")
 
-import numpy as np  # noqa: E402
-from gymnasium import spaces  # noqa: E402
-from sb3_contrib import MaskablePPO  # noqa: E402
-from sb3_contrib.common.maskable.policies import MaskableActorCriticPolicy  # noqa: E402
+import numpy as np
+from gymnasium import spaces
+from sb3_contrib import MaskablePPO
+from sb3_contrib.common.maskable.policies import MaskableActorCriticPolicy
 
-from agents.heuristic import HeuristicAgent  # noqa: E402
-from agents.ismcts import SearchConfig  # noqa: E402
-from agents.random_agent import RandomAgent  # noqa: E402
-from agents.rl_agent import RLAgent, _load_model  # noqa: E402
-from agents.rl_search import RLSearchAgent  # noqa: E402
-from engine.board import (  # noqa: E402
+from agents.heuristic import HeuristicAgent
+from agents.ismcts import SearchConfig
+from agents.random_agent import RandomAgent
+from agents.rl_agent import RLAgent, _load_model
+from agents.rl_search import RLSearchAgent
+from engine.board import (
     GEOMETRY,
     NUM_EDGES,
     NUM_LAND_HEXES,
     NUM_VERTICES,
 )
-from engine.game import CatanGame  # noqa: E402
-from engine.state import GameState, acting_player  # noqa: E402
-from experiments import search_eval as se  # noqa: E402
-from experiments.benchmark import benchmark_agent_factory  # noqa: E402
-from experiments.rollout import run_game  # noqa: E402
-from rl import graph_policy as gp  # noqa: E402
-from rl.action_space import (  # noqa: E402
+from engine.game import CatanGame
+from engine.state import GameState, acting_player
+from experiments import search_eval as se
+from experiments.benchmark import benchmark_agent_factory
+from experiments.rollout import run_game
+from rl import graph_policy as gp
+from rl.action_space import (
     EDGE_BASE,
     HEX_BASE,
     N_ATOMS,
     STEAL_BASE,
     VERTEX_CITY_BASE,
 )
-from rl.bc import _forward, generate, load_dataset, train_bc  # noqa: E402
-from rl.encoder import (  # noqa: E402
+from rl.bc import _forward, generate, load_dataset, train_bc
+from rl.encoder import (
     EDGE_OFFSET,
     HEX_OFFSET,
     OBS_DIM,
@@ -57,7 +57,7 @@ from rl.encoder import (  # noqa: E402
     VERTEX_OFFSET,
     ObservationEncoder,
 )
-from rl.train import (  # noqa: E402
+from rl.train import (
     TrainConfig,
     _adopt_checkpoint_policy,
     build_model,

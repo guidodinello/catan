@@ -39,7 +39,7 @@ def _path_edges(start_vertex: int, length: int) -> list[int]:
     current = start_vertex
     for _ in range(length):
         for e in GEOMETRY.vertex_edges[current]:
-            other = [v for v in GEOMETRY.edge_vertices[e] if v != current][0]
+            other = next(v for v in GEOMETRY.edge_vertices[e] if v != current)
             if other not in visited and e not in edges:
                 edges.append(e)
                 visited.add(other)
@@ -51,7 +51,7 @@ def _path_edges(start_vertex: int, length: int) -> list[int]:
 
 
 def test_longest_road_requires_at_least_five_segments() -> None:
-    game, state = _fresh_state()
+    _game, state = _fresh_state()
     start = 0
     edges = _path_edges(start, 4)
     state.players[0].road_edges.update(edges)
@@ -68,12 +68,12 @@ def test_longest_road_requires_at_least_five_segments() -> None:
 def test_branching_road_counts_longest_simple_path_not_sum_of_branches() -> None:
     """3-edge path + a 2-edge branch off one of its vertices sums to 5, but
     the longest *simple* path through the resulting tree is only 4 edges."""
-    game, state = _fresh_state()
+    _game, state = _fresh_state()
     main_path = _path_edges(0, 3)
     main_vertices = [0]
     current_v = 0
     for e in main_path:
-        current_v = [v for v in GEOMETRY.edge_vertices[e] if v != current_v][0]
+        current_v = next(v for v in GEOMETRY.edge_vertices[e] if v != current_v)
         main_vertices.append(current_v)
     interior_vertices = main_vertices[1:-1]  # exclude both endpoints
     main_vertices_set = set(main_vertices)
@@ -89,7 +89,7 @@ def test_branching_road_counts_longest_simple_path_not_sum_of_branches() -> None
             for e in GEOMETRY.vertex_edges[current]:
                 if e in main_path or e in candidate:
                     continue
-                other = [v for v in GEOMETRY.edge_vertices[e] if v != current][0]
+                other = next(v for v in GEOMETRY.edge_vertices[e] if v != current)
                 if other not in used_vertices:
                     candidate.append(e)
                     used_vertices.add(other)
@@ -112,7 +112,7 @@ def test_branching_road_counts_longest_simple_path_not_sum_of_branches() -> None
 
 
 def test_strictly_longer_road_steals_the_card() -> None:
-    game, state = _fresh_state()
+    _game, state = _fresh_state()
     state.players[0].road_edges.update(_path_edges(0, 5))
     _update_longest_road(state)
     assert state.longest_road_owner == 0
@@ -127,7 +127,7 @@ def test_strictly_longer_road_steals_the_card() -> None:
 
 
 def test_incumbent_keeps_card_on_tie() -> None:
-    game, state = _fresh_state()
+    _game, state = _fresh_state()
     state.players[0].road_edges.update(_path_edges(0, 5))
     _update_longest_road(state)
     assert state.longest_road_owner == 0
@@ -141,7 +141,7 @@ def test_incumbent_keeps_card_on_tie() -> None:
 
 
 def test_card_becomes_unowned_when_incumbent_drops_and_others_tie() -> None:
-    game, state = _fresh_state()
+    _game, state = _fresh_state()
     chain = _path_edges(0, 6)
     state.players[0].road_edges.update(chain)
     _update_longest_road(state)
@@ -174,7 +174,7 @@ def test_card_becomes_unowned_when_incumbent_drops_and_others_tie() -> None:
 
 
 def test_largest_army_requires_three_knights_and_strict_steal() -> None:
-    game, state = _fresh_state()
+    _game, state = _fresh_state()
     state.players[0].played_knights = 2
     _update_largest_army(state)
     assert state.largest_army_owner is None

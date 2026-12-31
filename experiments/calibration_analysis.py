@@ -82,7 +82,7 @@ def headline(rows: Rows) -> dict[str, Any]:
     point = stat(np.arange(len(y)))
     cis = _boot_rows(stat, len(y), BOOT_SEED, N_BOOT_HEADLINE)
     return {
-        "n_games": int(len(y)),
+        "n_games": len(y),
         "win_rate": float(y.mean()),
         "metrics": {k: {"value": point[k], "ci95": cis[k]} for k in point},
         "reliability_v_plus": reliability_table(sc["v_plus"], y),
@@ -126,8 +126,8 @@ def all_states(rows: Rows) -> dict[str, Any]:
     point = stat(np.arange(len(y)))
     cis = cluster_bootstrap(stat, game, n_boot=N_BOOT_CLUSTER, seed=BOOT_SEED)
     return {
-        "n_states": int(len(y)),
-        "n_games": int(len(np.unique(game))),
+        "n_states": len(y),
+        "n_games": len(np.unique(game)),
         "turn_cuts": list(TURN_CUTS),
         "leader_vp_cuts": list(LEADER_CUTS),
         "metrics": {k: {"value": point[k], "ci95": _ci(cis[k])} for k in point},
@@ -170,8 +170,8 @@ def offer_probe(rows: Rows) -> dict[str, Any]:
     drop = rows["offer_shortfall_drop"]
     shape = rows["offer_cards_out"] > rows["offer_cards_in"]
     return {
-        "n_offers": int(len(dv)),
-        "n_games_with_offer": int(len(np.unique(rows["offer_game"]))),
+        "n_offers": len(dv),
+        "n_games_with_offer": len(np.unique(rows["offer_game"])),
         "dv": {
             "quantiles": quantiles(dv),
             "share_positive": float((dv > 0).mean()),
@@ -206,7 +206,7 @@ def _summ(x: NDArray[Any]) -> dict[str, float]:
     if len(x) == 0:
         return {"n": 0}
     return {
-        "n": int(len(x)),
+        "n": len(x),
         "mean": float(x.mean()),
         "share_positive": float((x > 0).mean()),
     }

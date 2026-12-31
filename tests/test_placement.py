@@ -136,7 +136,7 @@ def test_road_cannot_extend_through_opponent_settlement() -> None:
         a.edge_id for a in game.legal_actions(state) if isinstance(a, PlaceRoad)
     }
     for e in beyond_edges:
-        other_endpoint = [v for v in GEOMETRY.edge_vertices[e] if v != far_vertex][0]
+        other_endpoint = next(v for v in GEOMETRY.edge_vertices[e] if v != far_vertex)
         connects_via_other_endpoint = (
             other_endpoint
             in {vv for re in player.road_edges for vv in GEOMETRY.edge_vertices[re]}
@@ -178,13 +178,13 @@ def test_city_upgrade_returns_settlement_piece_and_allows_new_settlement() -> No
     e1 = next(
         e for e in GEOMETRY.vertex_edges[settlement_vertex] if not owned_by_anyone(e)
     )
-    intermediate = [v for v in GEOMETRY.edge_vertices[e1] if v != settlement_vertex][0]
+    intermediate = next(v for v in GEOMETRY.edge_vertices[e1] if v != settlement_vertex)
     e2 = next(
         e
         for e in GEOMETRY.vertex_edges[intermediate]
         if e != e1 and not owned_by_anyone(e)
     )
-    far = [v for v in GEOMETRY.edge_vertices[e2] if v != intermediate][0]
+    far = next(v for v in GEOMETRY.edge_vertices[e2] if v != intermediate)
 
     for other in state.players:
         if other is player:

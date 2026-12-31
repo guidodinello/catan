@@ -209,5 +209,6 @@ def test_server_import_and_non_rl_games_never_import_torch() -> None:
         capture_output=True,
         text=True,
         cwd=Path(__file__).resolve().parent.parent,
+        check=False,
     )
     assert result.returncode == 0, result.stderr

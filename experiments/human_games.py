@@ -90,16 +90,24 @@ def build_schedule() -> tuple[Slot, ...]:
 SCHEDULE_007 = build_schedule()
 
 KNOWN_BIASES = [
-    "n=12 per bot kind: the Wilson CIs are very wide and the rl-vs-heuristic "
-    "comparison has essentially no power -- descriptive only.",
+    (
+        "n=12 per bot kind: the Wilson CIs are very wide and the rl-vs-heuristic "
+        "comparison has essentially no power -- descriptive only."
+    ),
     "Chance for a human seat in a 4-player game is 25%.",
-    "One human whose skill is self-assessed (see the log); results say "
-    "nothing about other humans.",
-    "Domestic trading is disabled for every bot (they never propose and "
-    "always reject) -- temporary, catan #28.",
+    (
+        "One human whose skill is self-assessed (see the log); results say "
+        "nothing about other humans."
+    ),
+    (
+        "Domestic trading is disabled for every bot (they never propose and "
+        "always reject) -- temporary, catan #28."
+    ),
     "An abandoned game counts as a human loss (pre-registered).",
-    "The human learns over the 24 games; the pair order alternates to "
-    "avoid confounding that with bot kind, but does not remove it.",
+    (
+        "The human learns over the 24 games; the pair order alternates to "
+        "avoid confounding that with bot kind, but does not remove it."
+    ),
 ]
 
 
